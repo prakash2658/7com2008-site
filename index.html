@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7COM2008 Cloud Coursework Site</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                         Helvetica, Arial, sans-serif;
+            max-width: 720px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            line-height: 1.5;
+            color: #222;
+        }
+        h1 { border-bottom: 2px solid #0057b7; padding-bottom: .3rem; }
+        code {
+            background: #f3f3f3;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        footer {
+            margin-top: 3rem;
+            font-size: .85rem;
+            color: #666;
+            border-top: 1px solid #eee;
+            padding-top: .5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>7COM2008 - Cloud Coursework</h1>
+    <p>
+        This is a minimal static site deployed on
+        <strong>render.com</strong> from a public GitHub repository.
+        It is reached from host <code>H1</code> inside a Mininet
+        topology that routes outbound traffic through a NAT, then
+        across three OpenFlow switches to the public internet.
+    </p>
+
+    <h2>What this demonstrates</h2>
+    <ul>
+        <li>Emulated Mininet network with NAT to the public internet.</li>
+        <li>Continuous deployment from a GitHub repository to a
+            render.com static-site service.</li>
+        <li>End-to-end reachability from an emulated host to a
+            real cloud-hosted resource.</li>
+    </ul>
+
+    <h2>How to reach it from Mininet</h2>
+    <pre><code>mininet&gt; xterm h1
+# then inside the xterm:
+lynx https://my-coursework-site.onrender.com
+# or:
+curl -s https://my-coursework-site.onrender.com | head</code></pre>
+
+    <footer>
+        University of Hertfordshire &middot; School of Physics,
+        Engineering and Computer Science &middot; 7COM2008 Wireless
+        Mobile and Cloud Networking &middot; 2026/27
+    </footer>
+</body>
+</html>
